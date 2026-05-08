@@ -1,0 +1,17 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# SQL Server files
+*.mdf
+*.ldf
+*.bak
+
+# Excel / data files (large; use links in README instead)
+*.xlsx
+*.xls
+*.zip
+
+# Editor
+.vscode/
+.idea/
